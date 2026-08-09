@@ -20,6 +20,7 @@ export const Header: React.FC<HeaderProps> = ({
   const navLinks = [
     { label: 'Overview', href: '#overview' },
     { label: 'Syneergee Backend', href: '#syneergee' },
+    { label: 'School Websites', href: '#school-websites' },
     { label: 'ML & Deep Learning', href: '#ml-projects' },
     { label: 'Global Mentorship', href: '#teaching' },
     { label: 'GitHub Repos', href: '#github' },

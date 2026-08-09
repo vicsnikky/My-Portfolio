@@ -128,6 +128,23 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose, onOpe
               <div className="bg-slate-950 p-5 rounded-xl border border-slate-800 space-y-2">
                 <div className="flex justify-between items-start">
                   <div>
+                    <h4 className="text-base font-bold text-white">Web Platform Engineer & Institutional Architect</h4>
+                    <p className="text-xs text-emerald-400 font-medium">Ajebo Community High School (ajebocommunityhighschool.com) & Mercy Heritage School (mercyheritageschool.com)</p>
+                  </div>
+                  <span className="text-xs font-mono text-slate-400 bg-slate-900 px-2.5 py-1 rounded border border-slate-800">
+                    2022 — Present
+                  </span>
+                </div>
+                <ul className="space-y-1.5 text-xs text-slate-300 list-disc list-inside leading-relaxed pt-2">
+                  <li>Architected and launched full production web platforms for Ajebo Community High School and Mercy Heritage School.</li>
+                  <li>Implemented responsive digital campus portals, academic announcement channels, and parent/student communication channels.</li>
+                  <li>Currently managing active web development projects and custom digital platforms for educational and enterprise clients.</li>
+                </ul>
+              </div>
+
+              <div className="bg-slate-950 p-5 rounded-xl border border-slate-800 space-y-2">
+                <div className="flex justify-between items-start">
+                  <div>
                     <h4 className="text-base font-bold text-white">Deep Learning & Machine Learning Engineer</h4>
                     <p className="text-xs text-purple-400 font-medium">AI Solutions & Open Source (GitHub: @vicsnikky)</p>
                   </div>

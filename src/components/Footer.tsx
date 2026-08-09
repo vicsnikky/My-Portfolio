@@ -40,6 +40,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenContact, onOpenResume, onO
             <ul className="space-y-2">
               <li><a href="#overview" className="hover:text-white transition-colors">Overview</a></li>
               <li><a href="#syneergee" className="hover:text-white transition-colors">Syneergee.com Backend Architecture</a></li>
+              <li><a href="#school-websites" className="hover:text-white transition-colors">School Websites & Web Platforms</a></li>
               <li><a href="#ml-projects" className="hover:text-white transition-colors">Deep Learning & ML Sandbox</a></li>
               <li><a href="#teaching" className="hover:text-white transition-colors">Global Mentorship (NG, UK, US)</a></li>
               <li><a href="#github" className="hover:text-white transition-colors">GitHub Code Repositories</a></li>

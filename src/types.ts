@@ -2,7 +2,7 @@ export interface Project {
   id: string;
   title: string;
   subtitle: string;
-  category: 'backend' | 'ml-dl' | 'nlp-rag' | 'predictive';
+  category: 'backend' | 'ml-dl' | 'nlp-rag' | 'predictive' | 'web-platform';
   description: string;
   longDescription: string;
   websiteUrl?: string;
@@ -17,6 +17,19 @@ export interface Project {
     caching: string;
     throughput: string;
   };
+}
+
+export interface WebPlatformProject {
+  id: string;
+  title: string;
+  institutionName: string;
+  websiteUrl: string;
+  status: 'Live' | 'In Progress' | 'Active Development';
+  category: 'Secondary Education' | 'Primary & Basic Education' | 'Client Enterprise Web';
+  description: string;
+  keyFeatures: string[];
+  techStack: string[];
+  badgeColor?: string;
 }
 
 export interface TeachingRegion {

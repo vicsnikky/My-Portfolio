@@ -17,7 +17,7 @@ export const AiRecruiterAssistant: React.FC<AiRecruiterAssistantProps> = ({
     {
       id: 'init-1',
       sender: 'assistant',
-      text: "Hello! I am Victor Alo's AI Recruiter Assistant. I can answer technical questions about Victor's Python backend architecture for Syneergee.com, deep learning model deployments, teaching track record across NG/UK/US, or schedule an interview with him. How can I assist you today?",
+      text: "Hello! I am Victor Alo's AI Recruiter Assistant. I can answer questions about Victor's Python backend architecture for Syneergee.com, deep learning model deployments, school web platforms (like ajebocommunityhighschool.com and mercyheritageschool.com), teaching track record across NG/UK/US, or schedule an interview with him. How can I assist you today?",
       timestamp: 'Just now',
     },
   ]);
@@ -27,6 +27,7 @@ export const AiRecruiterAssistant: React.FC<AiRecruiterAssistantProps> = ({
 
   const suggestedPrompts = [
     'How did Victor engineer the Syneergee backend?',
+    'Tell me about school platforms Victor built (Ajebo & Mercy Heritage)',
     'What PyTorch & ML projects has Victor built?',
     'Tell me about Victor teaching 500+ students in NG, UK & USA',
     'Is Victor available for full-time backend or AI roles?',

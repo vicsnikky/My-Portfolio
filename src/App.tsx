@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Header } from './components/Header';
 import { Hero } from './components/Hero';
 import { SyneergeeSpotlight } from './components/SyneergeeSpotlight';
+import { SchoolWebPlatforms } from './components/SchoolWebPlatforms';
 import { MachineLearningShowcase } from './components/MachineLearningShowcase';
 import { GlobalTeachingMap } from './components/GlobalTeachingMap';
 import { GitHubShowcase } from './components/GitHubShowcase';
@@ -18,7 +19,7 @@ export default function App() {
 
   useEffect(() => {
     const handleScroll = () => {
-      const sections = ['overview', 'syneergee', 'ml-projects', 'teaching', 'github'];
+      const sections = ['overview', 'syneergee', 'school-websites', 'ml-projects', 'teaching', 'github'];
       const scrollPosition = window.scrollY + 200;
 
       for (const section of sections) {
@@ -58,6 +59,9 @@ export default function App() {
 
         {/* Syneergee.com Backend Spotlight */}
         <SyneergeeSpotlight />
+
+        {/* Educational & Client School Web Platforms */}
+        <SchoolWebPlatforms />
 
         {/* Deep Learning & ML Showcase */}
         <MachineLearningShowcase />

@@ -1,11 +1,11 @@
-import { Project, TeachingRegion, SkillGroup } from '../types';
+import { Project, TeachingRegion, SkillGroup, WebPlatformProject } from '../types';
 import syneergeePreview from '../assets/images/syneergee_preview_1785955216579.jpg';
 
 export const PERSONAL_INFO = {
   name: 'Victor Alo',
   title: 'Senior Python Backend Architect & AI/ML Engineer',
-  tagline: 'Building High-Performance Backend Infrastructure & Deep Learning Systems for Global Impact',
-  bio: 'Senior Backend & Machine Learning Engineer with specialized expertise in Python async microservices (FastAPI/Django), PyTorch/TensorFlow deep learning architectures, and scalable API platforms. Engine designer behind Syneergee.com networking backend and passionate educator who has trained 500+ developers across Nigeria, the UK, and the USA.',
+  tagline: 'Building High-Performance Backend Infrastructure, Deep Learning Systems & Web Platforms for Global Impact',
+  bio: 'Senior Backend & Machine Learning Engineer with specialized expertise in Python async microservices (FastAPI/Django), PyTorch/TensorFlow deep learning architectures, web platforms for educational institutions (e.g. Ajebo Community High School, Mercy Heritage School), and scalable API engines. Engine designer behind Syneergee.com networking backend and passionate educator who has trained 500+ developers across Nigeria, the UK, and the USA.',
   email: 'victoralo1862@gmail.com',
   githubUrl: 'https://github.com/vicsnikky?tab=repositories',
   githubUsername: 'vicsnikky',
@@ -16,8 +16,8 @@ export const PERSONAL_INFO = {
   stats: [
     { label: 'Platform Core Users Served', value: '100k+' },
     { label: 'Students Mentored', value: '500+' },
+    { label: 'Live Web Platforms Built', value: '10+' },
     { label: 'Countries Reached', value: '3 (NG, UK, US)' },
-    { label: 'API Latency Optimization', value: '<45ms' },
   ],
 };
 
@@ -93,6 +93,60 @@ export const PROJECTS: Project[] = [
       { label: 'Churn Retention Impact', value: '+28%' },
       { label: 'Feature Pipeline', value: 'Automated' },
     ],
+  },
+];
+
+export const SCHOOL_WEB_PROJECTS: WebPlatformProject[] = [
+  {
+    id: 'ajebo-community-high-school',
+    title: 'Ajebo Community High School Web Platform',
+    institutionName: 'Ajebo Community High School',
+    websiteUrl: 'https://ajebocommunityhighschool.com/',
+    status: 'Live',
+    category: 'Secondary Education',
+    description: 'Engineered and deployed the official web portal for Ajebo Community High School (ajebocommunityhighschool.com). Built with a responsive layout, academic news desk, student & parent resources, contact channels, and fast mobile loading performance.',
+    keyFeatures: [
+      'Responsive multi-page digital campus interface',
+      'School news & academic calendar announcement portal',
+      'Admissions guidance & contact management integration',
+      'Mobile-optimized performance & clean typographic layout',
+    ],
+    techStack: ['HTML5/CSS3', 'JavaScript', 'Responsive Web Design', 'SEO Optimization', 'Domain & SSL Setup'],
+    badgeColor: 'emerald',
+  },
+  {
+    id: 'mercy-heritage-school',
+    title: 'Mercy Heritage School Digital Campus',
+    institutionName: 'Mercy Heritage School',
+    websiteUrl: 'https://mercyheritageschool.com/',
+    status: 'Live',
+    category: 'Primary & Basic Education',
+    description: 'Architected and developed the official website for Mercy Heritage School (mercyheritageschool.com). Built to highlight school excellence, academic programs, admissions requirements, photo galleries, and direct parent-school inquiry channels.',
+    keyFeatures: [
+      'Modern, welcoming educational UI/UX design',
+      'Academic curriculum showcase & campus photo gallery',
+      'Parent inquiry forms & direct email notification',
+      'Fast load speeds with cross-browser compatibility',
+    ],
+    techStack: ['Web Engineering', 'Tailwind / Modern CSS', 'JavaScript', 'Responsive Layouts', 'Analytics'],
+    badgeColor: 'indigo',
+  },
+  {
+    id: 'active-client-websites',
+    title: 'Custom Client & Educational Web Applications',
+    institutionName: 'Client Projects & Web Platforms',
+    websiteUrl: 'https://github.com/vicsnikky',
+    status: 'Active Development',
+    category: 'Client Enterprise Web',
+    description: 'Actively engineering tailored web applications, institutional portals, and business websites for organizations seeking modern web presence, automated workflows, and high-performance digital identity.',
+    keyFeatures: [
+      'Tailored UI/UX & custom brand identity design',
+      'Mobile-first responsive web architecture',
+      'Form validation, database & API integrations',
+      'SEO, domain setup, & production hosting management',
+    ],
+    techStack: ['React', 'TypeScript', 'Tailwind CSS', 'Python APIs', 'Node.js'],
+    badgeColor: 'purple',
   },
 ];
 
