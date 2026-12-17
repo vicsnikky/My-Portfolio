@@ -3,9 +3,9 @@ import syneergeePreview from '../assets/images/syneergee_preview_1785955216579.j
 
 export const PERSONAL_INFO = {
   name: 'Victor Alo',
-  title: 'Senior Python Backend Architect & AI/ML Engineer',
-  tagline: 'Building High-Performance Backend Infrastructure, Deep Learning Systems & Web Platforms for Global Impact',
-  bio: 'Senior Backend & Machine Learning Engineer with specialized expertise in Python async microservices (FastAPI/Django), PyTorch/TensorFlow deep learning architectures, web platforms for educational institutions (e.g. Ajebo Community High School, Mercy Heritage School), and scalable API engines. Engine designer behind Syneergee.com networking backend and passionate educator who has trained 500+ developers across Nigeria, the UK, and the USA.',
+  title: 'Senior Python Backend Architect, AI/ML & MIS Data Engineer',
+  tagline: 'Building High-Performance Backend Infrastructure, Deep Learning Systems, Web Portals & MIS/BI Analytics',
+  bio: 'Senior Backend, Machine Learning & MIS Data Engineer with specialized expertise in Python async microservices (FastAPI/Django), PyTorch/TensorFlow deep learning architectures, Management Information Systems (MIS), Excel & Power BI analytics, and full-stack web portals for educational institutions (Fenster International School & Portal, Ajebo Community High School, Mercy Heritage School). Engine designer behind Syneergee.com networking backend and educator who has trained 500+ developers across Nigeria, the UK, and the USA.',
   email: 'victoralo1862@gmail.com',
   githubUrl: 'https://github.com/vicsnikky?tab=repositories',
   githubUsername: 'vicsnikky',
@@ -97,6 +97,40 @@ export const PROJECTS: Project[] = [
 ];
 
 export const SCHOOL_WEB_PROJECTS: WebPlatformProject[] = [
+  {
+    id: 'fenster-international-school',
+    title: 'Fenster International School (FIS) Website & CMS',
+    institutionName: 'Fenster International School',
+    websiteUrl: 'https://www.fensterinternationalschool.com/',
+    status: 'Live',
+    category: 'International Education',
+    description: 'Engineered the official modern web platform for Fenster International School (fensterinternationalschool.com), promoting academic pathways across Nigeria and Canada with a complete Content Management System (CMS).',
+    keyFeatures: [
+      'Full Content Management System (CMS) for dynamic school updates',
+      'Dual-region Nigeria & Canada international curriculum showcase',
+      'Admissions pipeline, campus profiles & inquiry workflows',
+      'Responsive architecture with SEO & OpenGraph metadata',
+    ],
+    techStack: ['React', 'TypeScript', 'CMS Architecture', 'Responsive UI', 'SEO & SSL'],
+    badgeColor: 'cyan',
+  },
+  {
+    id: 'fenster-assessment-portal',
+    title: 'Fenster International School — Assessment & LMS Portal',
+    institutionName: 'FIS Quiz & Academic Portal',
+    websiteUrl: 'https://portal.fensterinternationalschool.com/',
+    status: 'Live',
+    category: 'Assessment & LMS Portal',
+    description: 'Built the dedicated assessment and learning management portal (portal.fensterinternationalschool.com) powering scalable student performance tracking, AI quiz generation, online assessments, and official academic records.',
+    keyFeatures: [
+      'AI-powered quiz generation & timed online assessment engine',
+      'Automated student grading & scalable performance tracking',
+      'Official academic records & MIS report management',
+      'Role-based access for students, teachers & administrators',
+    ],
+    techStack: ['React', 'TypeScript', 'AI Quiz Engine', 'LMS & Grading', 'MIS Records'],
+    badgeColor: 'amber',
+  },
   {
     id: 'ajebo-community-high-school',
     title: 'Ajebo Community High School Web Platform',
@@ -233,6 +267,17 @@ export const SKILL_GROUPS: SkillGroup[] = [
       { name: 'RAG & Vector DBs (Chroma, FAISS)', level: 92, highlight: 'LangChain & LlamaIndex' },
       { name: 'Scikit-Learn & XGBoost', level: 95, highlight: 'Supervised ML & Analytics' },
       { name: 'MLOps & Model Serving', level: 85, highlight: 'MLflow, Docker Containers' },
+    ],
+  },
+  {
+    category: 'MIS, Business Intelligence & Data Analytics',
+    iconName: 'BarChart3',
+    skills: [
+      { name: 'Microsoft Power BI (DAX, Star Schema)', level: 94, highlight: 'Executive KPI Dashboards' },
+      { name: 'Microsoft Excel (Power Query, PivotTables)', level: 96, highlight: 'XLOOKUP, VBA & Modeling' },
+      { name: 'Management Information Systems (MIS)', level: 93, highlight: 'Academic & Ops Reporting' },
+      { name: 'SQL, ETL & Data Warehousing', level: 92, highlight: 'PostgreSQL & Automated Pipelines' },
+      { name: 'Python Data Analysis (Pandas, NumPy)', level: 95, highlight: 'Data Cleaning & Forecasting' },
     ],
   },
   {

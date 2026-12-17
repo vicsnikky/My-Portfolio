@@ -26,17 +26,17 @@ export const Hero: React.FC<HeroProps> = ({ onOpenContact, onOpenAiAssistant }) 
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
               </span>
-              <span>Available for Senior Python Backend & AI Engineering Roles</span>
+              <span>Available for Senior Python Backend, AI & MIS/BI Roles</span>
             </div>
 
             {/* Headline */}
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.15]">
-              Python Backend Architect & <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-purple-400 to-cyan-400">Deep Learning Engineer</span>
+              Python Backend Architect, <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-purple-400 to-cyan-400">AI & MIS Data Engineer</span>
             </h1>
 
             {/* Subtitle description */}
             <p className="text-lg sm:text-xl text-slate-300 font-normal leading-relaxed max-w-2xl">
-              Engineered the core Python backend for <a href="https://www.syneergee.com/" target="_blank" rel="noopener noreferrer" className="text-indigo-400 underline underline-offset-4 hover:text-indigo-300 transition-colors font-medium">Syneergee.com</a> (networking platform). Architecting sub-50ms REST/WebSocket APIs, PyTorch Deep Learning pipelines, and empowering 500+ students across Nigeria 🇳🇬, UK 🇬🇧, and USA 🇺🇸.
+              Engineered the core Python backend for <a href="https://www.syneergee.com/" target="_blank" rel="noopener noreferrer" className="text-indigo-400 underline underline-offset-4 hover:text-indigo-300 transition-colors font-medium">Syneergee.com</a> and full web/assessment portals for <a href="https://www.fensterinternationalschool.com/" target="_blank" rel="noopener noreferrer" className="text-cyan-400 underline underline-offset-4 hover:text-cyan-300 transition-colors font-medium">Fenster International School</a>. Delivering Deep Learning pipelines, MIS systems, Excel & Power BI analytics, and mentoring 500+ students across Nigeria 🇳🇬, UK 🇬🇧, and USA 🇺🇸.
             </p>
 
             {/* Key Expertise Tags */}
@@ -44,9 +44,9 @@ export const Hero: React.FC<HeroProps> = ({ onOpenContact, onOpenAiAssistant }) 
               {[
                 'Syneergee Backend Lead',
                 'FastAPI & Django',
-                'PyTorch & TensorFlow',
-                'RAG & Vector Search',
-                'Computer Vision',
+                'PyTorch & RAG AI',
+                'Power BI & Excel MIS',
+                'School Portals & LMS',
                 '500+ Global Students Mentored',
               ].map((tag) => (
                 <span

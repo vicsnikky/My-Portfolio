@@ -26,11 +26,10 @@ export const Footer: React.FC<FooterProps> = ({ onOpenContact, onOpenResume, onO
               <span className="text-base font-bold text-white tracking-tight">{PERSONAL_INFO.name}</span>
             </div>
             <p className="text-slate-400 max-w-sm leading-relaxed">
-              Senior Python Backend Architect & Deep Learning Engineer. Architect of the Syneergee.com backend engine and global educator across Nigeria, UK, and USA.
+              Senior Python Backend Architect, AI/ML & MIS Data Engineer. Architect of Syneergee.com backend, Fenster International School web & assessment portals, Power BI/Excel analytics, and global educator across Nigeria, UK, and USA.
             </p>
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-900 border border-slate-800 text-[11px] text-emerald-400 font-medium">
-              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-              <span>Open to Senior Python & AI Engineer Opportunities</span>
+              <span>Open to Senior Python, AI & MIS/BI Opportunities</span>
             </div>
           </div>
 
@@ -40,7 +39,8 @@ export const Footer: React.FC<FooterProps> = ({ onOpenContact, onOpenResume, onO
             <ul className="space-y-2">
               <li><a href="#overview" className="hover:text-white transition-colors">Overview</a></li>
               <li><a href="#syneergee" className="hover:text-white transition-colors">Syneergee.com Backend Architecture</a></li>
-              <li><a href="#school-websites" className="hover:text-white transition-colors">School Websites & Web Platforms</a></li>
+              <li><a href="#school-websites" className="hover:text-white transition-colors">School Websites & LMS Portals</a></li>
+              <li><a href="#mis-analytics" className="hover:text-white transition-colors">MIS, Excel & Power BI Analytics</a></li>
               <li><a href="#ml-projects" className="hover:text-white transition-colors">Deep Learning & ML Sandbox</a></li>
               <li><a href="#teaching" className="hover:text-white transition-colors">Global Mentorship (NG, UK, US)</a></li>
               <li><a href="#github" className="hover:text-white transition-colors">GitHub Code Repositories</a></li>

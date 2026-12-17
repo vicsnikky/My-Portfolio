@@ -19,11 +19,12 @@ export const Header: React.FC<HeaderProps> = ({
 
   const navLinks = [
     { label: 'Overview', href: '#overview' },
-    { label: 'Syneergee Backend', href: '#syneergee' },
-    { label: 'School Websites', href: '#school-websites' },
-    { label: 'ML & Deep Learning', href: '#ml-projects' },
-    { label: 'Global Mentorship', href: '#teaching' },
-    { label: 'GitHub Repos', href: '#github' },
+    { label: 'Syneergee', href: '#syneergee' },
+    { label: 'School Portals', href: '#school-websites' },
+    { label: 'MIS & Power BI', href: '#mis-analytics' },
+    { label: 'ML & AI', href: '#ml-projects' },
+    { label: 'Mentorship', href: '#teaching' },
+    { label: 'GitHub', href: '#github' },
   ];
 
   const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
@@ -37,11 +38,11 @@ export const Header: React.FC<HeaderProps> = ({
 
   return (
     <header className="sticky top-0 z-40 bg-slate-900/90 backdrop-blur-md border-b border-slate-800 text-slate-100 transition-all">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
         
         {/* Brand Logo */}
-        <a href="#overview" className="flex items-center gap-3 group">
-          <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-500 via-purple-500 to-cyan-500 p-0.5 flex items-center justify-center shadow-md shadow-indigo-500/20 group-hover:scale-105 transition-transform overflow-hidden">
+        <a href="#overview" className="flex items-center gap-3 group shrink-0">
+          <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-500 via-purple-500 to-cyan-500 p-0.5 flex items-center justify-center shadow-md shadow-indigo-500/20 group-hover:scale-105 transition-transform overflow-hidden shrink-0">
             <img
               src={PERSONAL_INFO.avatar}
               alt={PERSONAL_INFO.name}
@@ -49,20 +50,17 @@ export const Header: React.FC<HeaderProps> = ({
             />
           </div>
           <div>
-            <div className="font-bold text-lg tracking-tight text-white flex items-center gap-2">
+            <div className="font-bold text-lg tracking-tight text-white flex items-center gap-2 whitespace-nowrap">
               {PERSONAL_INFO.name}
-              <span className="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-semibold bg-indigo-500/10 text-indigo-400 border border-indigo-500/30">
-                PRO
-              </span>
             </div>
-            <div className="text-xs text-slate-400 font-medium tracking-wide">
-              Python Backend & AI Engineer
+            <div className="text-xs text-slate-400 font-medium tracking-wide whitespace-nowrap">
+              Python Backend, AI & MIS Engineer
             </div>
           </div>
         </a>
 
         {/* Desktop Navigation */}
-        <nav className="hidden md:flex items-center gap-1 lg:gap-2">
+        <nav className="hidden lg:flex items-center gap-1">
           {navLinks.map((link) => {
             const isActive = activeSection === link.href.substring(1);
             return (
@@ -70,7 +68,7 @@ export const Header: React.FC<HeaderProps> = ({
                 key={link.label}
                 href={link.href}
                 onClick={(e) => handleNavClick(e, link.href)}
-                className={`px-3 py-2 rounded-lg text-sm font-medium transition-colors ${
+                className={`px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap shrink-0 transition-colors ${
                   isActive
                     ? 'text-indigo-400 bg-indigo-500/10 border border-indigo-500/20'
                     : 'text-slate-300 hover:text-white hover:bg-slate-800/60'

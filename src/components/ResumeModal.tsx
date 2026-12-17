@@ -27,7 +27,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose, onOpe
             </div>
             <div>
               <h3 className="font-bold text-base text-white">Victor Alo — Professional Resume</h3>
-              <p className="text-xs text-slate-400">Senior Python Backend Architect & AI/ML Engineer</p>
+              <p className="text-xs text-slate-400">Senior Python Backend Architect, AI/ML & MIS Data Engineer</p>
             </div>
           </div>
 
@@ -82,7 +82,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose, onOpe
               Technical Proficiency Matrix
             </h3>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {SKILL_GROUPS.map((group) => (
                 <div key={group.category} className="bg-slate-950 p-4 rounded-xl border border-slate-800 space-y-3">
                   <h4 className="text-xs font-bold text-indigo-300">{group.category}</h4>
@@ -128,17 +128,34 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose, onOpe
               <div className="bg-slate-950 p-5 rounded-xl border border-slate-800 space-y-2">
                 <div className="flex justify-between items-start">
                   <div>
-                    <h4 className="text-base font-bold text-white">Web Platform Engineer & Institutional Architect</h4>
-                    <p className="text-xs text-emerald-400 font-medium">Ajebo Community High School (ajebocommunityhighschool.com) & Mercy Heritage School (mercyheritageschool.com)</p>
+                    <h4 className="text-base font-bold text-white">MIS & Business Intelligence Data Analyst</h4>
+                    <p className="text-xs text-amber-400 font-medium">Management Information Systems • Microsoft Excel & Power BI</p>
+                  </div>
+                  <span className="text-xs font-mono text-slate-400 bg-slate-900 px-2.5 py-1 rounded border border-slate-800">
+                    2021 — Present
+                  </span>
+                </div>
+                <ul className="space-y-1.5 text-xs text-slate-300 list-disc list-inside leading-relaxed pt-2">
+                  <li>Designed Management Information Systems (MIS) for academic performance tracking, operational audits, and institutional reporting.</li>
+                  <li>Built interactive Power BI executive dashboards using Star Schema data modeling, custom DAX measures, and Row-Level Security (RLS).</li>
+                  <li>Automated multi-source data cleaning and financial/gradebook reconciliation using Microsoft Excel (Power Query, PivotTables, XLOOKUP, VBA) and Python Pandas.</li>
+                </ul>
+              </div>
+
+              <div className="bg-slate-950 p-5 rounded-xl border border-slate-800 space-y-2">
+                <div className="flex justify-between items-start">
+                  <div>
+                    <h4 className="text-base font-bold text-white">Web Platform & LMS Portal Architect</h4>
+                    <p className="text-xs text-emerald-400 font-medium">Fenster International School (fensterinternationalschool.com & portal.fensterinternationalschool.com) • Ajebo Community High School • Mercy Heritage School</p>
                   </div>
                   <span className="text-xs font-mono text-slate-400 bg-slate-900 px-2.5 py-1 rounded border border-slate-800">
                     2022 — Present
                   </span>
                 </div>
                 <ul className="space-y-1.5 text-xs text-slate-300 list-disc list-inside leading-relaxed pt-2">
+                  <li>Built the Fenster International School website with a full Content Management System (CMS) promoting academic pathways across Nigeria and Canada.</li>
+                  <li>Engineered the FIS Quiz & Academic Assessment Portal (portal.fensterinternationalschool.com) with AI quiz generation, scalable performance tracking, and official academic records.</li>
                   <li>Architected and launched full production web platforms for Ajebo Community High School and Mercy Heritage School.</li>
-                  <li>Implemented responsive digital campus portals, academic announcement channels, and parent/student communication channels.</li>
-                  <li>Currently managing active web development projects and custom digital platforms for educational and enterprise clients.</li>
                 </ul>
               </div>
 

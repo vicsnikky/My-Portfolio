@@ -25,7 +25,12 @@ export interface WebPlatformProject {
   institutionName: string;
   websiteUrl: string;
   status: 'Live' | 'In Progress' | 'Active Development';
-  category: 'Secondary Education' | 'Primary & Basic Education' | 'Client Enterprise Web';
+  category:
+    | 'Secondary Education'
+    | 'Primary & Basic Education'
+    | 'International Education'
+    | 'Assessment & LMS Portal'
+    | 'Client Enterprise Web';
   description: string;
   keyFeatures: string[];
   techStack: string[];
